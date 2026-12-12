@@ -8,6 +8,10 @@ const nextConfig = {
     ignoreDuringBuilds: true,
   },
   images: {
+    // TEMPORARY: the Vercel Hobby image quota is used up, so optimized images
+    // fail with 402 until it resets. Serve originals directly (Supabase/public)
+    // until then. Remove this line after the reset to turn optimization back on.
+    unoptimized: true,
     // Keep processed images for 31 days. Next 15 defaults to 60 seconds and
     // Supabase sends max-age=3600, so Vercel re-processed every image hourly.
     minimumCacheTTL: 2678400,
