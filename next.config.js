@@ -8,6 +8,14 @@ const nextConfig = {
     ignoreDuringBuilds: true,
   },
   images: {
+    // Keep processed images for 31 days. Next 15 defaults to 60 seconds and
+    // Supabase sends max-age=3600, so Vercel re-processed every image hourly.
+    minimumCacheTTL: 2678400,
+    // Fewer widths and a single quality = fewer variants per image.
+    formats: ['image/webp'],
+    deviceSizes: [640, 1080, 1920],
+    imageSizes: [128, 384],
+    qualities: [75],
     remotePatterns: [
       {
         protocol: 'https',

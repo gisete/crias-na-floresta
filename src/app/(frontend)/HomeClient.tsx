@@ -102,7 +102,6 @@ export default function HomeClient({ pageContent }: HomeClientProps) {
           fill
           className="object-cover"
           sizes="100vw"
-          quality={90}
         />
 
         {/* Centered Container Box */}
