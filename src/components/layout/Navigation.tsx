@@ -29,6 +29,7 @@ export default function Navigation() {
           <Link href="/">
             <Image
               src="/images/crias-na-floresta-logo.png"
+              unoptimized
               alt="Crias na Floresta"
               width={300}
               height={96}

@@ -63,7 +63,6 @@ export default function Hero({
                     className="object-cover brightness-75 blur-md scale-110"
                     style={{ objectPosition }}
                     priority
-                    quality={50}
                   />
                 </div>
               )}
@@ -90,7 +89,6 @@ export default function Hero({
                     className="object-cover brightness-75"
                     style={{ objectPosition }}
                     priority
-                    quality={90}
                   />
                 )}
               </video>
@@ -104,7 +102,6 @@ export default function Hero({
                 className="object-cover brightness-75"
                 style={{ objectPosition }}
                 priority
-                quality={90}
               />
             )
           )}
@@ -152,7 +149,6 @@ export default function Hero({
                   className="object-cover brightness-75 blur-md scale-110"
                   style={{ objectPosition }}
                   priority
-                  quality={50}
                 />
               </div>
             )}
@@ -179,7 +175,6 @@ export default function Hero({
                   className="object-cover brightness-75"
                   style={{ objectPosition }}
                   priority
-                  quality={90}
                 />
               )}
             </video>
@@ -193,7 +188,6 @@ export default function Hero({
               className="object-cover brightness-75"
               style={{ objectPosition }}
               priority
-              quality={90}
             />
           )
         )}

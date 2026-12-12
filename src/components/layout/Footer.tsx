@@ -12,6 +12,7 @@ export default function Footer() {
           <a href="/">
             <Image
               src="/images/crias-na-floresta-logo.png"
+              unoptimized
               alt="Crias na Floresta"
               width={200}
               height={64}

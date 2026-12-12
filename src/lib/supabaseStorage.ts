@@ -30,6 +30,8 @@ export const supabaseAdapter: Adapter = ({ collection, prefix }) => {
           .upload(filePath, file.buffer, {
             contentType: file.mimeType,
             upsert: true,
+            // Let browsers and Vercel cache uploaded files for a year
+            cacheControl: '31536000',
           });
 
         if (error) {
